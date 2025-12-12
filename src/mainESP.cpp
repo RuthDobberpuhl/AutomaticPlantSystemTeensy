@@ -25,7 +25,7 @@ int waterPumpPin = 40; // Pin for water pump control
 
 
 //threshold values
-int moistureThreshold = 30; 
+int moistureThreshold = 35; 
 int tempThresholdLow = 17; // degrees Celsius  
 int tempThresholdHigh = 25; // degrees Celsius
 int humidityThresholdLow = 40; // percentage
